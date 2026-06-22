@@ -1,0 +1,662 @@
+/* Standard Document Styling for CiviL Platform */
+
+/* Document Container */
+.document-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.8;
+    color: #1a1a1a;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.document-header {
+    margin-bottom: 4rem;
+    padding-bottom: 2rem;
+    border-bottom: 4px solid #2563eb;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 2.5rem;
+    border-radius: 8px;
+    margin-left: -2.5rem;
+    margin-right: -2.5rem;
+    margin-top: -2.5rem;
+}
+
+.document-meta {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.document-category {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: white;
+    border-radius: 6px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+}
+
+.document-date {
+    color: #64748b;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.document-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Content Area */
+.document-content {
+    margin-bottom: 4rem;
+    padding: 2.5rem 0;
+}
+
+/* Headings with Clear Visual Hierarchy */
+.document-content h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 3rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem;
+    padding-top: 0.75rem;
+    border-bottom: 3px solid #2563eb;
+    border-top: 1px solid #e2e8f0;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #f8fafc 0%, transparent 100%);
+    padding-left: 1rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+}
+
+.document-content h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #64748b;
+    letter-spacing: -0.01em;
+    line-height: 1.4;
+    font-family: 'Segoe UI', sans-serif;
+    padding-left: 0.5rem;
+}
+
+.document-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 2rem;
+    margin-bottom: 0.875rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid #94a3b8;
+    line-height: 1.4;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.document-content h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #475569;
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+    font-family: 'Segoe UI', sans-serif;
+    padding-left: 0.5rem;
+    border-left: 3px solid #2563eb;
+}
+
+.document-content h5 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-top: 1.5rem;
+    margin-bottom: 0.65rem;
+    line-height: 1.5;
+    font-family: 'Segoe UI', sans-serif;
+    text-decoration: underline;
+    text-decoration-color: #cbd5e1;
+    text-underline-offset: 4px;
+}
+
+.document-content h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Paragraphs with Clear Spacing and Indentation */
+.document-content p {
+    margin-bottom: 1.5rem;
+    font-size: 1.125rem;
+    line-height: 2;
+    color: #1f2937;
+    text-align: justify;
+    text-indent: 0;
+    hyphens: auto;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* Legal-style bracketed list items: (1), (a), (i), etc. */
+.document-content .legal-list-item {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    line-height: 1.8;
+    font-size: 1.125rem;
+    color: #1f2937;
+    align-items: flex-start;
+}
+
+.document-content .legal-list-item .list-marker {
+    flex: 0 0 auto;
+    font-weight: 600;
+    color: #1f2937;
+    min-width: 2.5rem;
+}
+
+.document-content .legal-list-item .list-content {
+    flex: 1 1 auto;
+}
+
+.document-content .legal-list-item.legal-list-letter .list-marker {
+    color: #1f2937;
+}
+
+.document-content .legal-list-item.legal-list-roman .list-marker {
+    color: #1f2937;
+}
+
+/* Table of Contents Entries - Clean Design */
+.document-content .toc-entry {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 0;
+    line-height: 1.6;
+    font-size: 1.0625rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.document-content .toc-title {
+    flex: 0 1 auto;
+    color: #334155;
+    font-weight: 500;
+}
+
+.document-content .toc-dots {
+    flex: 1 1 auto;
+    border-bottom: 2px dotted #cbd5e1;
+    margin: 0 0.5rem;
+    min-width: 2rem;
+    height: 1px;
+    align-self: center;
+}
+
+.document-content .toc-page {
+    flex: 0 0 auto;
+    color: #2563eb;
+    font-weight: 700;
+    font-size: 0.95rem;
+    min-width: 2.5rem;
+    text-align: right;
+}
+
+/* First paragraph after headings - no indent */
+.document-content h1 + p,
+.document-content h2 + p,
+.document-content h3 + p,
+.document-content h4 + p,
+.document-content h5 + p,
+.document-content h6 + p {
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+/* Nested paragraphs get subtle indent for clarity */
+.document-content li > p {
+    text-indent: 0;
+    margin-bottom: 0.75rem;
+}
+
+/* Links with Better Styling */
+.document-content a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s ease;
+    padding-bottom: 1px;
+}
+
+.document-content a:hover {
+    color: #1e40af;
+    border-bottom-color: #2563eb;
+    background-color: rgba(37, 99, 235, 0.05);
+}
+
+/* Lists with Clear Hierarchy and Indentation */
+.document-content ul,
+.document-content ol {
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+    padding-left: 3rem;
+    font-size: 1.125rem;
+    line-height: 2;
+    color: #1f2937;
+}
+
+.document-content li {
+    margin-bottom: 1rem;
+    padding-left: 0.75rem;
+    position: relative;
+}
+
+/* Top-level list items */
+.document-content > ul > li,
+.document-content > ol > li {
+    font-weight: 500;
+}
+
+/* Nested lists - clear indentation */
+.document-content ul ul,
+.document-content ol ol,
+.document-content ul ol,
+.document-content ol ul {
+    margin-top: 0.75rem;
+    margin-bottom: 0.75rem;
+    padding-left: 2.5rem;
+    font-size: 1.0625rem;
+}
+
+/* Second level nesting */
+.document-content ul ul ul,
+.document-content ol ol ol {
+    padding-left: 2.5rem;
+    font-size: 1rem;
+}
+
+/* Bullet styling for better visibility */
+.document-content ul li::marker {
+    color: #2563eb;
+    font-size: 1.3em;
+}
+
+.document-content ol li::marker {
+    color: #2563eb;
+    font-weight: 700;
+    font-size: 1.1em;
+}
+
+/* Nested list markers - different colors for hierarchy */
+.document-content ul ul li::marker {
+    color: #64748b;
+}
+
+.document-content ul ul ul li::marker {
+    color: #94a3b8;
+}
+
+/* Enhanced Tables with Clear Structure */
+.document-content table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 3rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 1.0625rem;
+    border: 2px solid #e2e8f0;
+}
+
+.document-content thead {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: white;
+}
+
+.document-content th {
+    padding: 1.5rem 1.75rem;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.0625rem;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    border-bottom: 3px solid #1e40af;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.document-content td {
+    padding: 1.25rem 1.75rem;
+    border-bottom: 1px solid #e2e8f0;
+    color: #1f2937;
+    font-size: 1.0625rem;
+    vertical-align: top;
+}
+
+.document-content tr:last-child td {
+    border-bottom: none;
+}
+
+.document-content tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.document-content tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.document-content tbody tr:nth-child(odd) {
+    background: #f8fafc;
+}
+
+.document-content tbody tr:nth-child(odd):hover {
+    background: #f1f5f9;
+}
+
+/* Table cells with lists */
+.document-content td ul,
+.document-content td ol {
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+}
+
+.document-content td li {
+    margin-bottom: 0.5rem;
+}
+
+/* Enhanced Code Blocks */
+.document-content code {
+    background: #f1f5f9;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Monaco', 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+    color: #dc2626;
+    font-weight: 500;
+    border: 1px solid #e2e8f0;
+}
+
+.document-content pre {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    color: #e2e8f0;
+    padding: 2rem;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 2.5rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border: 1px solid #334155;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.document-content pre code {
+    background: transparent;
+    padding: 0;
+    color: inherit;
+    border: none;
+    font-weight: 400;
+}
+
+/* Enhanced Blockquotes with Clear Indentation */
+.document-content blockquote {
+    margin: 2.5rem 0;
+    margin-left: 2rem;
+    padding: 1.5rem 2rem;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border-left: 6px solid #2563eb;
+    font-style: italic;
+    color: #475569;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    font-size: 1.125rem;
+    line-height: 1.9;
+}
+
+.document-content blockquote p {
+    margin: 0;
+    text-indent: 0;
+}
+
+.document-content blockquote p:first-of-type {
+    font-size: 1.125rem;
+}
+
+/* Nested blockquotes */
+.document-content blockquote blockquote {
+    margin-left: 1rem;
+    border-left-color: #64748b;
+}
+
+/* Horizontal Rule with Clear Visual Break */
+.document-content hr {
+    border: none;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #cbd5e1, transparent);
+    margin: 4rem 0;
+}
+
+/* Images */
+.document-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 2.5rem 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    display: block;
+}
+
+/* Strong and Emphasis - Clear Visual Distinction */
+.document-content strong {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.document-content em {
+    font-style: italic;
+    color: #475569;
+}
+
+/* Definition Lists */
+.document-content dl {
+    margin: 2rem 0;
+}
+
+.document-content dt {
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+}
+
+.document-content dd {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid #cbd5e1;
+    color: #475569;
+}
+
+/* Section Dividers */
+.document-content section {
+    margin-bottom: 3rem;
+}
+
+/* Footer */
+.document-footer {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 3px solid #e2e8f0;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .document-container {
+        padding: 1.5rem;
+        border-radius: 0;
+    }
+    
+    .document-header {
+        margin-left: -1.5rem;
+        margin-right: -1.5rem;
+        margin-top: -1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .document-title {
+        font-size: 2.25rem;
+    }
+    
+    .document-content h1 {
+        font-size: 2rem;
+        margin-left: 0;
+        margin-right: 0;
+        padding-left: 0.5rem;
+    }
+    
+    .document-content h2 {
+        font-size: 1.75rem;
+    }
+    
+    .document-content h3 {
+        font-size: 1.5rem;
+    }
+    
+    .document-content h4 {
+        font-size: 1.25rem;
+    }
+    
+    .document-content p,
+    .document-content li {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+    
+    .document-content ul,
+    .document-content ol {
+        padding-left: 2rem;
+    }
+    
+    .document-content ul ul,
+    .document-content ol ol {
+        padding-left: 1.5rem;
+    }
+    
+    .document-content table {
+        font-size: 0.875rem;
+    }
+    
+    .document-content th,
+    .document-content td {
+        padding: 0.75rem;
+    }
+    
+    .document-content blockquote {
+        margin-left: 0.5rem;
+        padding: 1rem 1.25rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .document-container {
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    .document-header {
+        border-bottom-color: #000;
+        background: none;
+    }
+    
+    .document-content a {
+        color: #000;
+        text-decoration: underline;
+    }
+    
+    .document-footer {
+        border-top-color: #000;
+    }
+    
+    .document-content h1,
+    .document-content h2,
+    .document-content h3 {
+        page-break-after: avoid;
+    }
+    
+    .document-content table,
+    .document-content blockquote {
+        page-break-inside: avoid;
+    }
+}
+
+/* Loading dots animation for chat */
+.loading-dots {
+    display: inline-block;
+    margin-left: 4px;
+}
+
+.loading-dots span {
+    display: inline-block;
+    animation: loadingDots 1.4s infinite;
+    opacity: 0;
+}
+
+.loading-dots span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.loading-dots span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes loadingDots {
+    0%, 20%, 100% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+}
